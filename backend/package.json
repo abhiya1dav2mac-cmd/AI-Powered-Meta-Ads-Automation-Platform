@@ -1,0 +1,28 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node -r dotenv/config server.js",
+    "dev": "node --watch -r dotenv/config server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.325",
+    "@anthropic-ai/sdk": "0.93.0",
+    "axios": "^1.7.9",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "googleapis": "^190.0.0",
+    "mongoose": "^8.24.9",
+    "multer": "^2.5.0",
+    "socket.io": "^4.8.4",
+    "xlsx": "^0.18.5"
+  }
+}
